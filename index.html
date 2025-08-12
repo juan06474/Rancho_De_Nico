@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🏠 Rancho de Nico - Comida Casera con Amor</title>
+    <link rel="icon" href="imagenes/rancho niko.jpg">
+    <link rel="stylesheet" href="css/ccjuancho.css">
+</head>
+<body>
+    <header class="header">
+        <div class="logo-container">
+            <a href="index.html"><img src="imagenes/rancho niko.jpg" alt="Logo Rancho de Nico" class="logo"></a>
+            <h1>Rancho de Nico</h1>
+        </div>
+        <nav class="nav-menu">
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#quienessomos">¿Quiénes Somos?</a></li>
+                <li><a href="#syp">Menú</a></li>
+                <li><a href="#gf">Galería</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+                <li><a href="#fds">Sugerencias</a></li>
+                <li>
+                    <a href="#" class="cart-btn" id="cart-button">
+                        <i class="fas fa-shopping-cart"></i>
+                <img src="imagenes/carro-de-la-compra.png" width="35">
+                        <span class="cart-count">0</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+        <div class="mobile-menu-btn">
+            <i class="fas fa-bars"></i>
+        </div>
+    </header>
+
+    <div class="cart-overlay" id="cart-overlay">
+        <div class="cart-container">
+            <div class="cart-header">
+                <button class="close-cart" id="close-cart">
+                    <i class="fas fa-times"></i>
+                </button>
+<div class="payment-methods">
+    <h4>Métodos de Pago</h4>
+    <div class="nequi-payment">
+        <p>Paga con Nequi escaneando este código QR:</p>
+        <img src="imagenes/imagen QR nequi.jpg" alt="QR de Nequi" class="nequi-qr">
+        <p>Número Nequi: 3132610972</p>
+    </div>
+</div>
+            </div>
+            <div class="cart-items" id="cart-items">
+                <p class="empty-cart-message">Tu carrito está vacío</p>
+            </div>
+            <div class="cart-total">
+                <h4>Total: <span id="cart-total">$0</span></h4>
+            </div>
+            <div class="cart-actions">
+                <button class="btn btn-clear" id="clear-cart">Vaciar Carrito</button>
+                <button class="btn btn-checkout" id="checkout">Finalizar Compra</button>
+                
+            </div>
+        </div>
+    </div>
+
+    <main class="main-content">
+        <section id="inicio" class="hero-section">
+            <div class="hero-text">
+                <h2>Dale a tu paladar la dicha de disfrutar comida hecha con amor</h2>
+                <p>Siéntete cómo en casa con cada uno de nuestros exquisitos e inigualables platos.</p>
+                <a href="#syp" class="btn">Ver Menú</a>
+            </div>
+            <div class="hero-image">
+                <img src="imagenes/vistalago2.jpg" alt="Vista del Rancho de Nico" width="420" height="390">
+            </div>
+        </section>
+
+        <section id="quienessomos" class="about-section">
+            <h2>¿Quiénes Somos?</h2>
+            <div class="about-content">
+                <p>El Rancho de Nico te espera con todas las ansias. Lo primordial para nosotros es todo lo que tiene que ver con todas las clases de pescados y también lo que tú quieras pedir. Estamos para atenderte de la mejor manera.</p>
+            </div>
+        </section>
+
+        <section id="syp" class="menu-section">
+            <h2>🔥 Nuestro Menú 🔥</h2>
+            <div class="menu-categories">
+                <div class="menu-category">
+                    <h3>Platos Principales</h3>
+                    <div class="menu-items">
+                        
+                        <div class="menu-item" data-id="2" data-name="Sancocho de Gallina" data-price="30000">
+                            <div class="item-info">
+                                <h4>Sancocho de Gallina</h4>
+                <img src="imagenes/sancocho.jpeg" width="240" height="180">
+                                <p class="price">$30.000</p>
+                            </div>
+                            <button class="btn btn-add">Agregar</button>
+                        </div>
+
+                        <div class="menu-item" data-id="3" data-name="Asado Huilense" data-price="30000">
+                            <div class="item-info">
+                                <h4>Asado Huilense</h4>
+                                <img src="imagenes/asado huilense.webp" width="240" height="180">
+                                <p class="price">$30.000</p>
+                            </div>
+                            <button class="btn btn-add">Agregar</button>
+                        </div>
+
+                        <div class="menu-item" data-id="4" data-name="Lomo de Cerdo" data-price="30000">
+                            <div class="item-info">
+                                <h4>Lomo de Cerdo</h4>
+                                
+                <img src="imagenes/lomo de cerdo.jpg" width="240" height="180">
+                                <p class="price">$30.000</p>
+                            </div>
+                            <button class="btn btn-add">Agregar</button>
+                        </div>
+
+                        <div class="menu-item" data-id="7" data-name="Mojarra Dorada" data-price="30000">
+                            <div class="item-info">
+                                <h4>Mojarra Dorada</h4>
+                                
+                <img src="imagenes/mojarra dorada.jpg" width="240" height="180">
+                                <p class="price">$30.000</p>
+                            </div>
+                            <button class="btn btn-add">Agregar</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-category">
+                    <h3>Bebidas</h3>
+                    <div class="menu-items">
+                        <div class="menu-item" data-id="10" data-name="Gaseosas" data-price="5000">
+                            <div class="item-info">
+                                <h4>Gaseosas</h4>
+                                <img src="imagenes/gaseosas-home-min.png" width="240" height="180">
+                                <p class="price">$5.000</p>
+                            </div>
+                            <button class="btn btn-add">Agregar</button>
+                        </div>
+                        <div class="menu-item" data-id="11" data-name="Cervezas" data-price="7000">
+                            <div class="item-info">
+                                <h4>Cervezas</h4>
+                                <img src="imagenes/EP_CerveceriaPolar_HeroImage_2560x152610_EN952265_MG223741210.jpg" width="240" height="180">
+                                <p class="price">$7.000</p>
+                            </div>
+                            <button class="btn btn-add">Agregar</button>
+                        </div>
+                        <div class="menu-item" data-id="12" data-name="Limonada Natural" data-price="4000">
+                            <div class="item-info">
+                                <h4>Limonada Natural</h4>
+                                <img src="imagenes/limonada natural.webp" width="240" height="180">
+                                <p class="price">$4.000</p>
+                            </div>
+                            <button class="btn btn-add">Agregar</button>
+                        </div>
+                        <div class="menu-item" data-id="13" data-name="Jugos Naturales" data-price="5000">
+                            <div class="item-info">
+                                <h4>Jugos Naturales</h4>
+                                <img src="imagenes/jugos naturales.jpg" width="240" height="180">
+                                <p class="price">$5.000</p>
+                            </div>
+                            <button class="btn btn-add">Agregar</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="gf" class="gallery-section">
+            <h2>Galería de Fotos</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="imagenes/ASADO.jpg" alt="Asado Huilense" width="380" height="350">
+                </div>
+                <div class="gallery-item">
+                    <img src="imagenes/PATOS.jpg" alt="Patos del Rancho" width="380" height="350">
+                </div>
+                <div class="gallery-item">
+                    <img src="imagenes/DESCANSO.jpg" alt="Ambiente del Rancho" width="380" height="350">
+                </div>
+            </div>
+            <div class="video-container">
+                <video src="video/video rancho de niko.mp4" controls autoplay muted loop width="200"></video>
+            </div>
+        </section>
+
+        <section id="contacto" class="contact-section">
+            <h2>Contacto</h2>
+            <div class="contact-methods">
+                <div class="contact-method">
+                    <i class="fas fa-phone"></i>
+                    <a href="tel:+573132610972">📲3132610972</a>
+                </div>
+                <div class="contact-method">
+                    <i class="fab fa-whatsapp"></i>
+                    <img src="imagenes/whatsap.png" width="25">
+                    <a href="https://wa.me/573132610972" target="_blank">3132610972</a>
+                </div>
+                <div class="contact-method">
+                    <i class="fab fa-instagram"></i>
+                    <img src="imagenes/instagram.webp" width="35">
+                    <a href="https://www.instagram.com/explore/locations/597919075/rancho-de-nico-pitalito/?hl=es-la" target="_blank">Rancho De Niko</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="fds" class="form-section">
+            <h2>Formulario de Sugerencias</h2>
+            <form action="https://formspree.io/f/movlqjpv" method="POST" class="suggestion-form">
+                <div class="form-group">
+                    <label for="nombre">Nombre y Apellido</label>
+                    <input type="text" id="nombre" name="nombre" placeholder="Nombre y Apellido" required>
+                </div>
+                <div class="form-group">
+                    <label for="correo">Correo Electrónico</label>
+                    <input type="email" id="correo" name="correo" placeholder="Correo Electrónico" required>
+                </div>
+                <div class="form-group">
+                    <label for="telefono">Número de Teléfono</label>
+                    <input type="text" id="telefono" name="telefono" placeholder="Número de Teléfono" required>
+                </div>
+                <div class="form-group">
+                    <label for="sugerencia">Caja de Sugerencia</label>
+                    <textarea id="sugerencia" name="mensaje" placeholder="Déjanos un comentario" required></textarea>
+                </div>
+                <button type="submit" class="btn">Enviar</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>🤗🫶 ¡Gracias por preferirnos! 🫶🤗</p>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>
